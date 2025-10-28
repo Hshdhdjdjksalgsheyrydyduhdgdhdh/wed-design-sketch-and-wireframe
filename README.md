@@ -1,2 +1,2 @@
-# wed-design-sketch-and-wireframe
+# web-design-sketch-and-wireframe
 my assignment
